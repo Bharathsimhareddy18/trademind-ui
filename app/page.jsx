@@ -7,7 +7,7 @@ import ChatAgent from '../components/ChatAgent'
 import Navbar from '../components/Navbar'
 import Footer from '../components/Footer'
 
-const API = "http://localhost:8000"
+const API = process.env.NEXT_PUBLIC_API_URL
 
 export default function Home() {
   const [account, setAccount] = useState(null)
